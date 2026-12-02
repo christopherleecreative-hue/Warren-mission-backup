@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY - shadow trials, not the live book; net of 0.5% fee + 0.5% slippage per side; day-close data (BTC Markets AUD)",
- "asof": "2026-12-01T16:35:01Z",
+ "asof": "2026-12-02T21:58:40Z",
  "target": "A$1000 (+100%) within 30 days of mission start",
  "books": [
   {
@@ -32,8 +32,8 @@
    "family": "cash",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 500.0,
    "return_pct": 0.0,
    "max_drawdown_pct": 0.0
@@ -43,8 +43,8 @@
    "family": "tsmom_vol",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 485.61,
    "return_pct": -2.88,
    "max_drawdown_pct": -2.88
@@ -54,8 +54,8 @@
    "family": "breakout",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 478.11,
    "return_pct": -4.38,
    "max_drawdown_pct": -4.54
@@ -65,8 +65,8 @@
    "family": "trend",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 474.03,
    "return_pct": -5.19,
    "max_drawdown_pct": -5.19
@@ -76,8 +76,8 @@
    "family": "donchian_ens",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 463.44,
    "return_pct": -7.31,
    "max_drawdown_pct": -7.31
@@ -87,8 +87,8 @@
    "family": "moonshot",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 457.78,
    "return_pct": -8.44,
    "max_drawdown_pct": -8.44
@@ -98,8 +98,8 @@
    "family": "newlist",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 456.8,
    "return_pct": -8.64,
    "max_drawdown_pct": -8.64
@@ -109,8 +109,8 @@
    "family": "gated",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 442.03,
    "return_pct": -11.59,
    "max_drawdown_pct": -11.59
@@ -120,8 +120,8 @@
    "family": "xsmom",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 426.71,
    "return_pct": -14.66,
    "max_drawdown_pct": -14.66
@@ -131,8 +131,8 @@
    "family": "xsmom",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 424.66,
    "return_pct": -15.07,
    "max_drawdown_pct": -16.07
@@ -142,8 +142,8 @@
    "family": "xsmom",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 423.36,
    "return_pct": -15.33,
    "max_drawdown_pct": -15.33
@@ -153,8 +153,8 @@
    "family": "meanrev",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 423.07,
    "return_pct": -15.39,
    "max_drawdown_pct": -15.69
@@ -164,8 +164,8 @@
    "family": "moonshot",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
    "equity": 408.76,
    "return_pct": -18.25,
    "max_drawdown_pct": -18.25
@@ -175,10 +175,10 @@
    "family": "dca",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
-   "equity": 389.05,
-   "return_pct": -22.19,
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
+   "equity": 389.14,
+   "return_pct": -22.17,
    "max_drawdown_pct": -23.47
   },
   {
@@ -186,10 +186,10 @@
    "family": "hold",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
-   "equity": 371.25,
-   "return_pct": -25.75,
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
+   "equity": 371.34,
+   "return_pct": -25.73,
    "max_drawdown_pct": -26.66
   },
   {
@@ -197,21 +197,21 @@
    "family": "rotate1",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
-   "equity": 342.26,
-   "return_pct": -31.55,
-   "max_drawdown_pct": -31.55
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
+   "equity": 331.79,
+   "return_pct": -33.64,
+   "max_drawdown_pct": -33.64
   },
   {
    "id": "BENCH-EW10",
    "family": "ew",
    "status": "active",
    "start": "2026-10-12",
-   "days": 50,
-   "last_day": "2026-11-30T00:00:00.000000Z",
-   "equity": 329.86,
-   "return_pct": -34.03,
+   "days": 51,
+   "last_day": "2026-12-01T00:00:00.000000Z",
+   "equity": 330.29,
+   "return_pct": -33.94,
    "max_drawdown_pct": -36.02
   }
  ]
