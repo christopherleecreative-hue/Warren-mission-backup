@@ -1,36 +1,36 @@
 {
  "label": "PAPER ONLY - shadow lab: shorts and leverage, modelled with verified Independent Reserve costs (0.5% fee + 0.1% slippage per side, 0.05%/day long interest on the borrowed part, 0.03%/day short). Never the live book.",
- "asof": "2026-12-02T21:58:39Z",
+ "asof": "2026-12-04T01:25:29Z",
  "start": "2026-10-12",
  "target": "A$1000 (+100%)",
  "books": [
   {
-   "id": "LAB1-trend-ls-3x",
-   "family": "trend_ls",
-   "leverage": 3.0,
-   "days": 50,
-   "equity": 984.83,
-   "return_pct": 96.97,
-   "max_drawdown_pct": -13.84,
-   "ruined": false
-  },
-  {
    "id": "LABV20261012-trend_ls-3x",
    "family": "trend_ls",
    "leverage": 3.0,
-   "days": 50,
-   "equity": 966.02,
-   "return_pct": 93.2,
+   "days": 52,
+   "equity": 1214.58,
+   "return_pct": 142.92,
    "max_drawdown_pct": -17.27,
+   "ruined": false
+  },
+  {
+   "id": "LAB1-trend-ls-3x",
+   "family": "trend_ls",
+   "leverage": 3.0,
+   "days": 52,
+   "equity": 1159.35,
+   "return_pct": 131.87,
+   "max_drawdown_pct": -13.84,
    "ruined": false
   },
   {
    "id": "LAB2-btc-ls-3x",
    "family": "btc_ls",
    "leverage": 3.0,
-   "days": 50,
-   "equity": 838.12,
-   "return_pct": 67.62,
+   "days": 52,
+   "equity": 1140.27,
+   "return_pct": 128.05,
    "max_drawdown_pct": -13.9,
    "ruined": false
   },
@@ -38,49 +38,19 @@
    "id": "LAB4-trend-ls-2x",
    "family": "trend_ls",
    "leverage": 2.0,
-   "days": 50,
-   "equity": 801.0,
-   "return_pct": 60.2,
+   "days": 52,
+   "equity": 894.7,
+   "return_pct": 78.94,
    "max_drawdown_pct": -9.28,
-   "ruined": false
-  },
-  {
-   "id": "LAB3-moon-long-3x",
-   "family": "moon_long",
-   "leverage": 3.0,
-   "days": 50,
-   "equity": 517.61,
-   "return_pct": 3.52,
-   "max_drawdown_pct": -5.56,
-   "ruined": false
-  },
-  {
-   "id": "LABV20261012-moon_long-2x",
-   "family": "moon_long",
-   "leverage": 2.0,
-   "days": 50,
-   "equity": 472.9,
-   "return_pct": -5.42,
-   "max_drawdown_pct": -11.22,
-   "ruined": false
-  },
-  {
-   "id": "LAB5-knife-short-3x",
-   "family": "knife_short",
-   "leverage": 3.0,
-   "days": 50,
-   "equity": 465.22,
-   "return_pct": -6.96,
-   "max_drawdown_pct": -6.96,
    "ruined": false
   },
   {
    "id": "LAB6-trend-ls-n100-k3-v8-3x",
    "family": "trend_ls",
    "leverage": 3.0,
-   "days": 50,
-   "equity": 435.11,
-   "return_pct": -12.98,
+   "days": 52,
+   "equity": 547.06,
+   "return_pct": 9.41,
    "max_drawdown_pct": -48.86,
    "ruined": false
   },
@@ -88,10 +58,40 @@
    "id": "LAB7-trend-ls-n100-k3-v4-3x",
    "family": "trend_ls",
    "leverage": 3.0,
-   "days": 50,
-   "equity": 435.11,
-   "return_pct": -12.98,
+   "days": 52,
+   "equity": 547.06,
+   "return_pct": 9.41,
    "max_drawdown_pct": -48.86,
+   "ruined": false
+  },
+  {
+   "id": "LAB3-moon-long-3x",
+   "family": "moon_long",
+   "leverage": 3.0,
+   "days": 52,
+   "equity": 517.61,
+   "return_pct": 3.52,
+   "max_drawdown_pct": -5.56,
+   "ruined": false
+  },
+  {
+   "id": "LAB5-knife-short-3x",
+   "family": "knife_short",
+   "leverage": 3.0,
+   "days": 52,
+   "equity": 465.22,
+   "return_pct": -6.96,
+   "max_drawdown_pct": -6.96,
+   "ruined": false
+  },
+  {
+   "id": "LABV20261012-moon_long-2x",
+   "family": "moon_long",
+   "leverage": 2.0,
+   "days": 52,
+   "equity": 408.8,
+   "return_pct": -18.24,
+   "max_drawdown_pct": -18.24,
    "ruined": false
   }
  ]
