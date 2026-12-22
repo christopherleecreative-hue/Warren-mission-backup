@@ -1,7 +1,7 @@
 # Warren mission cloud backup
 
-Run 2026-12-21 06:11 UTC. Paper only. Goal A$500 to A$1,000 by 11 Nov 2026.
+Run 2026-12-22 06:59 UTC. Paper only. Goal A$500 to A$1,000 by 11 Nov 2026.
 
-Best book here: LAB2-btc-ls-3x at A$1229.30 (69 days). Books needing the Mac's 103-coin store (WIDE1-4) are not run in the cloud.
+Best book here: LAB2-btc-ls-3x at A$1350.85 (70 days). Books needing the Mac's 103-coin store (WIDE1-4) are not run in the cloud.
 
 Files: scoreboard.md, scoreboard.json, lab-scoreboard.json.
