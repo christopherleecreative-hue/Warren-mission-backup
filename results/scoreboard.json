@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY - shadow trials, not the live book; net of 0.5% fee + 0.5% slippage per side; day-close data (BTC Markets AUD)",
- "asof": "2027-01-01T07:32:43Z",
+ "asof": "2027-01-02T06:59:26Z",
  "target": "A$1000 (+100%) within 30 days of mission start",
  "books": [
   {
@@ -32,8 +32,8 @@
    "family": "cash",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 500.0,
    "return_pct": 0.0,
    "max_drawdown_pct": 0.0
@@ -43,63 +43,63 @@
    "family": "tsmom_vol",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 485.61,
-   "return_pct": -2.88,
-   "max_drawdown_pct": -2.88
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 480.1,
+   "return_pct": -3.98,
+   "max_drawdown_pct": -3.98
   },
   {
    "id": "C1-trend-btceth",
    "family": "trend",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 472.72,
-   "return_pct": -5.46,
-   "max_drawdown_pct": -5.46
-  },
-  {
-   "id": "C3-breakout20",
-   "family": "breakout",
-   "status": "active",
-   "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 462.41,
-   "return_pct": -7.52,
-   "max_drawdown_pct": -8.64
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 464.33,
+   "return_pct": -7.13,
+   "max_drawdown_pct": -7.13
   },
   {
    "id": "C10-donchian-ens-k5",
    "family": "donchian_ens",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 461.97,
-   "return_pct": -7.61,
-   "max_drawdown_pct": -7.61
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 459.83,
+   "return_pct": -8.03,
+   "max_drawdown_pct": -8.03
   },
   {
    "id": "C9-newlist-d3h10",
    "family": "newlist",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 456.8,
    "return_pct": -8.64,
    "max_drawdown_pct": -8.64
+  },
+  {
+   "id": "C3-breakout20",
+   "family": "breakout",
+   "status": "active",
+   "start": "2026-10-12",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 455.31,
+   "return_pct": -8.94,
+   "max_drawdown_pct": -8.94
   },
   {
    "id": "C11-gated-xsmom14",
    "family": "gated",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 442.03,
    "return_pct": -11.59,
    "max_drawdown_pct": -11.59
@@ -109,8 +109,8 @@
    "family": "xsmom",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 426.71,
    "return_pct": -14.66,
    "max_drawdown_pct": -14.66
@@ -120,8 +120,8 @@
    "family": "xsmom",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 424.66,
    "return_pct": -15.07,
    "max_drawdown_pct": -16.07
@@ -131,8 +131,8 @@
    "family": "xsmom",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 423.36,
    "return_pct": -15.33,
    "max_drawdown_pct": -15.33
@@ -142,8 +142,8 @@
    "family": "moonshot",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 416.56,
    "return_pct": -16.69,
    "max_drawdown_pct": -26.83
@@ -153,8 +153,8 @@
    "family": "moonshot",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 415.49,
    "return_pct": -16.9,
    "max_drawdown_pct": -26.83
@@ -164,8 +164,8 @@
    "family": "meanrev",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
    "equity": 402.68,
    "return_pct": -19.46,
    "max_drawdown_pct": -24.17
@@ -175,10 +175,10 @@
    "family": "dca",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 329.85,
-   "return_pct": -34.03,
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 316.23,
+   "return_pct": -36.75,
    "max_drawdown_pct": -43.78
   },
   {
@@ -186,10 +186,10 @@
    "family": "hold",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 314.76,
-   "return_pct": -37.05,
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 301.77,
+   "return_pct": -39.65,
    "max_drawdown_pct": -46.12
   },
   {
@@ -197,10 +197,10 @@
    "family": "ew",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 298.52,
-   "return_pct": -40.3,
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 291.41,
+   "return_pct": -41.72,
    "max_drawdown_pct": -47.74
   },
   {
@@ -208,10 +208,10 @@
    "family": "rotate1",
    "status": "active",
    "start": "2026-10-12",
-   "days": 81,
-   "last_day": "2026-12-31T00:00:00.000000Z",
-   "equity": 251.47,
-   "return_pct": -49.71,
+   "days": 82,
+   "last_day": "2027-01-01T00:00:00.000000Z",
+   "equity": 248.96,
+   "return_pct": -50.21,
    "max_drawdown_pct": -50.68
   }
  ]
